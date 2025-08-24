@@ -1,3 +1,3 @@
 Welcome to the Thankful wiki!
 
-This project was inspired based on the importance of daily positive mental health. The idea of this software is to have people write down what they are thankful for. Their thankful notes would be used and can potentially be shown on a screen called memories to help remind users what they had to be thankful for to invoke those good memories to reflect on. There will also be a timeline for them to scroll to see as well. 
+This project was inspired based on the importance of daily positive mental health. The idea of this software is to have people write down what they are thankful for. Their thankful notes would be used and will be shown on the home screen to help remind users what they had to be thankful for to invoke those good memories to reflect on. There will also be a timeline for them to scroll to see as well. 
